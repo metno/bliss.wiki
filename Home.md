@@ -16,7 +16,7 @@ Step-by-step
    * ensemble. rfg raster; aix vector of indexes to non-NAs gridpoints; xb matrix(length(aix),nens), where nens are the number of ensemble members presenting at least one non-NAs
 
 1. Read observations (iff_obs):
-   * n0 number of observations used for spatial interpolation
+   * n0 number of observations used for spatial interpolation (only not NA)
    * n0-vectors: VecX, VecY, VecXorig, VecYorig, VecLat, VecLon, VecZ, VecS, yo, yrf, VecLaf, prId, ydqc.flag, ovarc (observation error variance adjustment coefficients)
    * if precipitation/no-prec threshold defined: ixwet nwet-vector, ixdry ndry-vector
    * If cv_mode then prId.cv stations are reserved for CV. ncv-vectors: VecX_cv, VecY_cv, VecXorig_cv, VecYorig_cv, VecLat_cv, VecLon_cv, VecZ_cv, VecS_cv, yo_cv, yrf_cv. Others: ixwet_cv, ixdry_cv, nwet_cv, ndry_cv
@@ -28,15 +28,22 @@ Step-by-step
 1. If the number of observations is small enough (n0<maxobs_for_matrixInv), then compute matrix of distances
 
 1. Spatial interpolation: mode is "OI_firstguess"
+   * x_elab.
+   * y_elab.
+   * cv_elab.
+   * loocv_elab.
 
 1. Spatial interpolation: mode is "OI_multiscale"
+   * TODO: adapt to x_elab, y_elab, ...
 
 1. Spatial interpolation: mode is "OI_twosteptemperature"
+   * TODO: adapt to x_elab, y_elab, ...
 
 1. Spatial interpolation: mode is "hyletkf"
+   * TODO: adapt to x_elab, y_elab, ...
 
 1. Spatial interpolation: mode is "letkf"
- 
+   * TODO: adapt to x_elab, y_elab, ...
 
 
 
