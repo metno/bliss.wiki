@@ -1,4 +1,4 @@
-template for filenames:
+rules for output filenames:
 
 * off_mode_type_aux
 
