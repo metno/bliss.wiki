@@ -18,3 +18,8 @@ _CV mode_:
 **oi_multiscale_senorge_prec (wise branch)**
 
 `./bliss.r --config.file etc/bliss_oi_multiscale_senorge_prec.cfg --off_x out.nc`
+
+**oi_twostep_senorge_temperature (wise branch)**
+
+`./bliss.r --config.file etc/bliss_oi_twostep_senorge_temperature.cfg --off_x out.nc`
+
